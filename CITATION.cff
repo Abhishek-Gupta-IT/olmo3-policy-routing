@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying research manuscript and the repository version used."
+title: "Does Olmo 3 Change Its Decision When a Filing Deadline Changes?"
+type: software
+authors:
+  - family-names: "Gupta"
+    given-names: "Abhishek"
+    affiliation: "Independent Researcher"
+date-released: 2026-12-30
+repository-code: "https://github.com/Abhishek-Gupta-IT/olmo3-policy-routing"
+url: "https://github.com/Abhishek-Gupta-IT/olmo3-policy-routing"
+keywords:
+  - language models
+  - policy reasoning
+  - evaluation
+  - in-context learning
+  - paired testing
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Gupta"
+      given-names: "Abhishek"
+  title: "Does Olmo 3 Change Its Decision When a Filing Deadline Changes?"
+  year: 2026
+  url: "https://github.com/Abhishek-Gupta-IT/olmo3-policy-routing"
+  notes: "Independent research manuscript. Synthetic claims and recorded DGX results."

@@ -1,0 +1,9 @@
+{
+  "pilot.py": "55bd05a2ea60308273fe2a95918e043f366f9725317466c54f015eca83dcfe20",
+  "experiment.py": "584ec94d1fcbd53e4ad8e42aeee2208fb81802eb0c21d572bb2e618f08a52efc",
+  "compare.py": "b90b5fee3500e17874eb1d220f926aec2210884802e93186a7bda23d67bb54a1",
+  "answer_key.csv": "82559160889dcaab644bf71ee541bb8ef3426a3b7aff065a742e3a06d1d0c52a",
+  "policy.jsonl": "9a69519c0a40c6dcefeacd076f368e5c5aad67cf8b3f274e0afe140b4404dfa3",
+  "history.jsonl": "672eaf57de9f747dc5e6f0a9c9ae65e510539db87ddcd50f7a58363599c4f868",
+  "summary.jsonl": "dde8cb0bf9677f818d9fc2d2b365c575f980c22657726be5e70f903d210ef23a"
+}
