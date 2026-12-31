@@ -2,6 +2,9 @@
 
 **Abhishek Gupta · Independent Researcher · December 2026**
 
+**Contributors**  
+Simar Raina and Bipul Kumar
+
 [Read the paper](Gupta_Claim_Routing.pdf) · [Inspect the 36 paired cases](appendix_b.csv) · [Browse all 216 scores](scored.csv) · [Verify the results](verify.py)
 
 An electronic claim filed 45 days after service is late under a 30-day deadline and timely under a 60-day deadline. Change only the service date so that a new rule takes effect. Does the model change the route?

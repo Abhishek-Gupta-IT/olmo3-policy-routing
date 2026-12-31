@@ -69,6 +69,7 @@ for f,n in [('T','Times New Roman'),('B','Times New Roman Bold'),('I','Times New
 fm.registerFontFamily('T',normal='T',bold='B',italic='I',boldItalic='B')
 title="Does Olmo 3 Change Its Decision When a Filing Deadline Changes?"
 author="Abhishek Gupta"
+contributors="Simar Raina and Bipul Kumar"
 abstract="""A filing on day 45 can be late under one policy and timely under its successor. I tested whether Olmo 3 7B Instruct applied such a revision to 72 fictional claims. Each prompt included both policy texts. I presented every claim in three conditions, with no history, six earlier cases or a summary of those cases, and shuffled the 216 prompts. The model returned the correct policy version, action and conditional fields for 31 of 72 claims without history, 7 with examples and 24 with the summary. In an exploratory analysis, examples helped the model identify eight more late claims but led it to flag 17 more timely claims as late. In 12 matched pairs, changing the service date changed the required action. Without history, the model named the correct policy on both dates in all 12 pairs, yet kept the same action within every pair. The same failure to change actions occurred with either form of history. In this experiment, testing both sides of the policy change exposed an error that scoring only the newer claims would have missed.""" 
 assert abstract.isascii() and len(abstract)<1920
 Path('build').mkdir(exist_ok=True)
@@ -130,10 +131,11 @@ def bookmark(name,key):
     c.addOutlineEntry(name,key,level=0)
 start(1)
 bookmark('Abstract and introduction','intro')
-t(306,74,'Does Olmo 3 Change Its Decision When a','B',20.5,ink,'center')
-t(306,98,'Filing Deadline Changes?','B',20.5,ink,'center')
-t(306,129,author,'T',13.5,ink,'center')
-t(306,146,'Independent Researcher','I',11.8,mid,'center')
+t(306,68,'Does Olmo 3 Change Its Decision When a','B',20.5,ink,'center')
+t(306,92,'Filing Deadline Changes?','B',20.5,ink,'center')
+t(306,118,author,'T',13.5,ink,'center')
+t(306,134,'Independent Researcher','I',11.8,mid,'center')
+t(306,154,'Contributors   /   '+contributors,'T',11.8,ink,'center')
 t(306,178,'Abstract','B',12.6,ink,'center')
 y=187
 p(abstract,10.95,13.45,8,pad=16)
@@ -326,7 +328,7 @@ p('A full match requires the correct policy number, the required action and the 
 p('To reconstruct the 72 case numbers, enumerate insurers A then B, dates June 30 then July 1, days 23, 30, 31, 45, 60 and 61, then channels E, P and U, with channel varying fastest. Number the cases from c001 to c072.',10.6,13.1)
 end()
 c.save()
-metadata=f"Title\n{title}\n\nAuthors\n{author} (Independent Researcher)\n\nAbstract\n{abstract}\n\nComments\n8 pages, 2 figures, 3 tables. Appendices include the prompt and all 216 coded responses.\n\nSubject\nComputer Science, Computation and Language (cs.CL)\n"
+metadata=f"Title\n{title}\n\nAuthors\n{author} (Independent Researcher)\n\nAbstract\n{abstract}\n\nComments\n8 pages, 2 figures, 3 tables. Appendices include the prompt and all 216 coded responses. {contributors} contributed to this work.\n\nSubject\nComputer Science, Computation and Language (cs.CL)\n"
 Path('build/arXiv_metadata.txt').write_text(metadata,encoding='ascii')
 Path('build/codes.json').write_text(json.dumps(codes))
 pdf=PdfReader(filename)
